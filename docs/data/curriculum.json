@@ -1,0 +1,234 @@
+[
+  {
+    "id": "S00-D001",
+    "title": "기초 진단과 수 체계",
+    "order": 1,
+    "prerequisites": [],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L001",
+    "title": "수를 넓혀야 하는 이유",
+    "order": 2,
+    "prerequisites": [
+      "S00-D001"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L002",
+    "title": "연산과 닫힘",
+    "order": 3,
+    "prerequisites": [
+      "S01-L001"
+    ],
+    "minutes": [
+      65,
+      90
+    ],
+    "status": "표준안",
+    "url": "curriculum/stage-01/S01-L002.html"
+  },
+  {
+    "id": "S01-L003",
+    "title": "항등원과 역원",
+    "order": 4,
+    "prerequisites": [
+      "S01-L002"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L004",
+    "title": "원소와 부분집합",
+    "order": 5,
+    "prerequisites": [
+      "S01-L003"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L005",
+    "title": "집합 연산과 멱집합",
+    "order": 6,
+    "prerequisites": [
+      "S01-L004"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L006",
+    "title": "명제와 조건",
+    "order": 7,
+    "prerequisites": [
+      "S01-L005"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L007",
+    "title": "양화사의 순서와 부정",
+    "order": 8,
+    "prerequisites": [
+      "S01-L006"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L008",
+    "title": "직접증명과 반례",
+    "order": 9,
+    "prerequisites": [
+      "S01-L007"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L009",
+    "title": "대우증명과 귀류법",
+    "order": 10,
+    "prerequisites": [
+      "S01-L008"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L010",
+    "title": "수학적 귀납법",
+    "order": 11,
+    "prerequisites": [
+      "S01-L009"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L011",
+    "title": "함수의 세 집합",
+    "order": 12,
+    "prerequisites": [
+      "S01-L010"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L012",
+    "title": "단사·전사와 전단사",
+    "order": 13,
+    "prerequisites": [
+      "S01-L011"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L013",
+    "title": "합성함수와 역함수",
+    "order": 14,
+    "prerequisites": [
+      "S01-L012"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L014",
+    "title": "관계와 동치류",
+    "order": 15,
+    "prerequisites": [
+      "S01-L013"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L015",
+    "title": "부분순서와 비교 가능성",
+    "order": 16,
+    "prerequisites": [
+      "S01-L014"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L016",
+    "title": "나눗셈 알고리즘",
+    "order": 17,
+    "prerequisites": [
+      "S01-L015"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L017",
+    "title": "합동식과 시계 연산",
+    "order": 18,
+    "prerequisites": [
+      "S01-L016"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L018",
+    "title": "정사각형의 대칭과 군",
+    "order": 19,
+    "prerequisites": [
+      "S01-L017"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L019",
+    "title": "종료 평가 A — 정의와 반례",
+    "order": 20,
+    "prerequisites": [
+      "S01-L018"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  },
+  {
+    "id": "S01-L020",
+    "title": "종료 평가 B — 증명과 연결",
+    "order": 21,
+    "prerequisites": [
+      "S01-L019"
+    ],
+    "minutes": null,
+    "status": "제작 예정",
+    "url": null
+  }
+]
