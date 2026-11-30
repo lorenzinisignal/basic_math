@@ -9,3 +9,6 @@
 
 
 이번 표준안의 Pages 빌드는 main에서 성공했다. 공개 루트의 배포 파일과 main/docs의 내용이 일치한다. 초기 배포 점검 시 만든 gh-pages 브랜치는 당시 docs의 스냅샷이다. 편집은 main/docs에서 한다. 배포 설정 화면에는 관리자 로그인이 필요하다.
+
+## 기초 진단과 1단계 공개본
+[기초 진단](docs/curriculum/stage-00/S00-D001.html)과 [1단계 20권](docs/curriculum/index.html)을 학습 순서대로 제공한다. [로드맵](docs/roadmap.html)은 0~5단계 선수관계, 예상 학습량과 단계 평가 기준을 설명한다. 학습 완료 상태는 개인 체크리스트에서 관리한다. tests/check.py는 내부 링크와 표준 교재를, tests/stage.py는 전체 21권의 브라우저 동작을 검증한다. Python 3, Playwright, Chromium을 사용하며 CHROMIUM_PATH로 브라우저 실행 경로를 지정할 수 있다.
