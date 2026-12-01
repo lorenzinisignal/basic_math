@@ -30,6 +30,11 @@ with sync_playwright() as p:
     for file in root.rglob("*.html"):
         route = file.relative_to(root).as_posix()
         page.goto(base+route)
+        menu = page.locator('header nav[aria-label="주 메뉴"] a')
+        assert menu.all_text_contents() == ["Math", "로드맵", "교육과정", "학습 안내"], route
+        assert menu.evaluate_all("links => links.map(link => link.href)") == [
+            base + path for path in ("index.html", "roadmap.html", "curriculum/index.html", "guide.html")
+        ], route
         ids["/"+route] = set(page.locator("[id]").evaluate_all("els=>els.map(e=>e.id)"))
         links.extend(page.locator("a[href], [src], link[href]").evaluate_all("els=>els.map(e=>e.href||e.src)"))
     for link in links:
