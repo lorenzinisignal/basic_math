@@ -43,6 +43,22 @@ with sync_playwright() as p:
             assert (root/unquote(u.path[1:])).exists(), link
             if u.fragment:
                 assert unquote(u.fragment) in ids[u.path], link
+    # Use the ordinary public URL when checking a Pages deployment.
+    catalog_base = os.environ.get("CATALOG_BASE_URL", base).rstrip("/") + "/"
+    page.goto(catalog_base)
+    page.get_by_role("link", name="교육과정", exact=True).click()
+    catalog_url = catalog_base + "curriculum/index.html"
+    for entry in entries:
+        assert page.url == catalog_url
+        rows = page.locator(".catalog li")
+        assert rows.count() == len(entries)
+        link = page.locator(f'.catalog li[id="{entry["id"]}"] > a')
+        assert link.is_visible(), entry["id"]
+        link.click()
+        assert page.url == catalog_base + entry["url"], entry["id"]
+        assert page.locator("h1").inner_text() == entry["title"], entry["id"]
+        page.get_by_role("link", name="교육과정", exact=True).click()
+    assert page.url == catalog_url
     page.goto(base+entries[2]["url"])
     assert page.locator("math annotation").count()==2
     assert page.locator("math").first.bounding_box()["width"]>50
