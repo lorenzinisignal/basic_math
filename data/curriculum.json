@@ -4,9 +4,12 @@
     "title": "기초 진단과 수 체계",
     "order": 1,
     "prerequisites": [],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      25,
+      35
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-00/S00-D001.html"
   },
   {
     "id": "S01-L001",
@@ -15,9 +18,12 @@
     "prerequisites": [
       "S00-D001"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      65,
+      90
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L001.html"
   },
   {
     "id": "S01-L002",
@@ -30,7 +36,7 @@
       65,
       90
     ],
-    "status": "표준안",
+    "status": "공개",
     "url": "curriculum/stage-01/S01-L002.html"
   },
   {
@@ -40,20 +46,26 @@
     "prerequisites": [
       "S01-L002"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L003.html"
   },
   {
     "id": "S01-L004",
     "title": "원소와 부분집합",
     "order": 5,
     "prerequisites": [
-      "S01-L003"
+      "S01-L001"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L004.html"
   },
   {
     "id": "S01-L005",
@@ -62,20 +74,26 @@
     "prerequisites": [
       "S01-L004"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L005.html"
   },
   {
     "id": "S01-L006",
     "title": "명제와 조건",
     "order": 7,
     "prerequisites": [
-      "S01-L005"
+      "S01-L004"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L006.html"
   },
   {
     "id": "S01-L007",
@@ -84,20 +102,27 @@
     "prerequisites": [
       "S01-L006"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L007.html"
   },
   {
     "id": "S01-L008",
     "title": "직접증명과 반례",
     "order": 9,
     "prerequisites": [
+      "S01-L006",
       "S01-L007"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L008.html"
   },
   {
     "id": "S01-L009",
@@ -106,42 +131,56 @@
     "prerequisites": [
       "S01-L008"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      65,
+      90
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L009.html"
   },
   {
     "id": "S01-L010",
     "title": "수학적 귀납법",
     "order": 11,
     "prerequisites": [
-      "S01-L009"
+      "S01-L008"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      65,
+      90
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L010.html"
   },
   {
     "id": "S01-L011",
     "title": "함수의 세 집합",
     "order": 12,
     "prerequisites": [
-      "S01-L010"
+      "S01-L004",
+      "S01-L005"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L011.html"
   },
   {
     "id": "S01-L012",
     "title": "단사·전사와 전단사",
     "order": 13,
     "prerequisites": [
+      "S01-L007",
       "S01-L011"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L012.html"
   },
   {
     "id": "S01-L013",
@@ -150,20 +189,27 @@
     "prerequisites": [
       "S01-L012"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L013.html"
   },
   {
     "id": "S01-L014",
     "title": "관계와 동치류",
     "order": 15,
     "prerequisites": [
-      "S01-L013"
+      "S01-L004",
+      "S01-L008"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L014.html"
   },
   {
     "id": "S01-L015",
@@ -172,63 +218,91 @@
     "prerequisites": [
       "S01-L014"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L015.html"
   },
   {
     "id": "S01-L016",
     "title": "나눗셈 알고리즘",
     "order": 17,
     "prerequisites": [
-      "S01-L015"
+      "S01-L001",
+      "S01-L008"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      50,
+      75
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L016.html"
   },
   {
     "id": "S01-L017",
     "title": "합동식과 시계 연산",
     "order": 18,
     "prerequisites": [
+      "S01-L014",
       "S01-L016"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      65,
+      90
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L017.html"
   },
   {
     "id": "S01-L018",
     "title": "정사각형의 대칭과 군",
     "order": 19,
     "prerequisites": [
+      "S01-L003",
+      "S01-L013",
       "S01-L017"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      65,
+      90
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L018.html"
   },
   {
     "id": "S01-L019",
     "title": "종료 평가 A — 정의와 반례",
     "order": 20,
     "prerequisites": [
-      "S01-L018"
+      "S01-L005",
+      "S01-L009",
+      "S01-L012",
+      "S01-L015"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      25,
+      45
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L019.html"
   },
   {
     "id": "S01-L020",
     "title": "종료 평가 B — 증명과 연결",
     "order": 21,
     "prerequisites": [
+      "S01-L010",
+      "S01-L017",
+      "S01-L018",
       "S01-L019"
     ],
-    "minutes": null,
-    "status": "제작 예정",
-    "url": null
+    "minutes": [
+      25,
+      45
+    ],
+    "status": "공개",
+    "url": "curriculum/stage-01/S01-L020.html"
   }
 ]
