@@ -54,7 +54,10 @@ with sync_playwright() as p:
         assert rows.count() == len(entries)
         link = page.locator(f'.catalog li[id="{entry["id"]}"] > a')
         assert link.is_visible(), entry["id"]
-        link.click()
+        action = link.get_by_text("교재 열기 →", exact=True)
+        assert action.is_visible(), entry["id"]
+        assert action.bounding_box()["height"] >= 44, entry["id"]
+        action.click()
         assert page.url == catalog_base + entry["url"], entry["id"]
         assert page.locator("h1").inner_text() == entry["title"], entry["id"]
         page.get_by_role("link", name="교육과정", exact=True).click()
